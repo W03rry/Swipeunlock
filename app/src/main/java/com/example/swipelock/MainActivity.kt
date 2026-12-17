@@ -1,5 +1,6 @@
 package com.example.swipelock
 
+import androidx.compose.ui.draw.clip
 import android.Manifest
 import android.content.Context
 import android.content.Intent
